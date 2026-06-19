@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit</title>
+  <meta name="description" content="A small student dashboard I made to organize tasks, notes, and study sessions." />
+
+
+  <link rel="stylesheet" href="main-styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,700;1,600&family=Schoolbell&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <dialog class="mobile-navigation" id="mobileMenu" aria-label="Mobile Navigation">
+    <nav>
+      <a href="#app-preview">Sneak Peek</a>
+      <a href="#features">What it Does</a>
+      <a href="#project-timeline">My Journey</a>
+      <a href="#reviews">What Friends Say</a>
+      <a href="#faq">FAQ</a>
+      <a href="#orbit-contact-form" class="btn-primary mobile-cta">Say Hello</a>
+    </nav>
+  </dialog>
+
+  <header class="site-header" id="mainNav">
+    <div class="header-inner container">
+      <a href="#" class="brand-logo">Orbit</a>
+      
+      <nav class="desktop-navigation" aria-label="Main Navigation">
+        <ul role="list">
+          <li><a href="#app-preview">Sneak Peek</a></li>
+          <li><a href="#features">What it Does</a></li>
+          <li><a href="#project-timeline">My Journey</a></li>
+          <li><a href="#reviews">Feedback</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#orbit-contact-form" class="btn-ghost">Send Feedback</a>
+        <a href="#features" class="btn-primary">Try It Out</a>
+      </div>
+
+      <button class="menu-toggle" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text-content">
+          <div class="announcement-badge reveal">
+            <span class="badge-icon">⌛</span>
+            <span>The two most powerful warriors are patience and time.</span>
+          </div>
+          <h1 class="hero-heading reveal reveal-delay-1">
+            Keeping my school work<br><em>under control.</em>
+          </h1>
+          <p class="hero-description reveal reveal-delay-2">
+           I wanted a simple place to keep my assignments and study sessions instead of using random notes everywhere. 
+          </p>
+          <div class="hero-buttons reveal reveal-delay-3">
+            <a href="#features" class="btn-primary-lg">
+              See what I made
+              <span class="icon-arrow">↓</span>
+            </a>
+            <a href="https://github.com/mado3308/orbit" target="_blank" class="btn-outline-lg">
+              View source code
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-illustration reveal reveal-delay-2">
+          <div class="mockup-window">
+            <div class="mockup-header">
+              <div class="window-controls">
+                <div class="control-dot red"></div>
+                <div class="control-dot yellow"></div>
+                <div class="control-dot green"></div>
+              </div>
+            </div>
+            <div class="mockup-body">
+              <header class="dashboard-header">
+                <h2>Welcome back to Orbit 👋</h2>
+                <span class="status-tag live" id="focusModeStatus">Focus Mode: Off</span>
+              </header>
+              
+              <div class="progress-section">
+                <div class="progress-bar-group">
+                  <div class="bar-fill physics" style="height:35%"></div>
+                  <div class="bar-fill history" style="height:55%"></div>
+                  <div class="bar-fill math active" id="mathProgressFill" style="height:40%"></div>
+                  <div class="bar-fill english" style="height:70%"></div>
+                </div>
+              </div>
+
+              <div class="stats-overview">
+                <div class="stat-box" id="statBoxPending">
+                  <span class="stat-number">3</span>
+                  <span class="stat-label">Tasks Pending</span>
+                </div>
+                <div class="stat-box" id="statBoxCompleted">
+                  <span class="stat-number">0</span>
+                  <span class="stat-label">Finished Today</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-number">5</span>
+                  <span class="stat-label">Day Streak 🔥</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="floating-alert success">
+            <span class="alert-icon">✓</span>
+            <div class="alert-text">
+              <strong>Local Dashboard Sync</strong>
+              <span>State updated successfully</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<script src="script.js" defer></script>
+</body>
+</html>
